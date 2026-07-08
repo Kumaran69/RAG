@@ -55,7 +55,12 @@ st.markdown("Upload any PDF and ask questions about it using AI!")
 # ── Get Groq API key ─────────────────────────────────────────
 # Priority: Streamlit secrets (for cloud deployment) → sidebar input (for
 # quick local testing without setting up a .env or secrets.toml file)
-groq_api_key = st.secrets.get("GROQ_API_KEY", None)
+# st.secrets raises an error (rather than returning None) if NO secrets
+# file exists at all locally, so we guard against that case here.
+try:
+    groq_api_key = st.secrets.get("GROQ_API_KEY", None)
+except Exception:
+    groq_api_key = None
 
 if not groq_api_key:
     with st.sidebar:
