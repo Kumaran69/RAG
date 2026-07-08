@@ -1,9 +1,10 @@
 streamlit
-langchain
-langchain-community
-langchain-groq
-langchain-chroma
-langchain-text-splitters
-chromadb
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core>=0.3.60,<1.0.0
+langchain-groq==0.2.5
+langchain-chroma==0.2.2
+langchain-text-splitters==0.3.8
+chromadb==0.5.23
 pypdf
 sentence-transformers
