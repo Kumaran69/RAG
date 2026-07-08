@@ -53,14 +53,18 @@ st.title("📄 PDF Question Answering Bot")
 st.markdown("Upload any PDF and ask questions about it using AI!")
 
 # ── Get Groq API key ─────────────────────────────────────────
-# Priority: Streamlit secrets (for cloud deployment) → sidebar input (for
-# quick local testing without setting up a .env or secrets.toml file)
+# Priority: Streamlit secrets (Streamlit Cloud) → environment variable
+# (Hugging Face Spaces, or any host that injects secrets as env vars) →
+# sidebar input (local testing fallback).
 # st.secrets raises an error (rather than returning None) if NO secrets
 # file exists at all locally, so we guard against that case here.
 try:
     groq_api_key = st.secrets.get("GROQ_API_KEY", None)
 except Exception:
     groq_api_key = None
+
+if not groq_api_key:
+    groq_api_key = os.environ.get("GROQ_API_KEY", None)
 
 if not groq_api_key:
     with st.sidebar:
