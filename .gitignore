@@ -1,5 +1,6 @@
 **/chroma_repo_fastapi/
 **/chroma_pdf_db/
+**/.streamlit/secrets.toml
 *.sqlite3
 __pycache__/
 *.pyc
