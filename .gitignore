@@ -1,0 +1,6 @@
+**/chroma_repo_fastapi/
+**/chroma_pdf_db/
+*.sqlite3
+__pycache__/
+*.pyc
+.env

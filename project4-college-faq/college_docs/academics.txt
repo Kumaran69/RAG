@@ -1,0 +1,322 @@
+COLLEGE ACADEMICS - FREQUENTLY ASKED QUESTIONS AND INFORMATION
+
+=============================================================
+1. DEPARTMENTS AND PROGRAMS
+=============================================================
+
+The college offers undergraduate and postgraduate programs across the following departments:
+
+- Computer Science and Engineering (CSE)
+- Electronics and Communication Engineering (ECE)
+- Mechanical Engineering (ME)
+- Civil Engineering (CE)
+- Electrical and Electronics Engineering (EEE)
+- Information Technology (IT)
+- Artificial Intelligence and Data Science (AIDS)
+- Business Administration (MBA)
+- Master of Computer Applications (MCA)
+
+Each department has experienced faculty members with PhD qualifications and industry expertise.
+
+=============================================================
+2. ADMISSION REQUIREMENTS
+=============================================================
+
+Undergraduate Admission:
+- Candidates must have completed 10+2 (Higher Secondary) with Physics, Chemistry, and Mathematics.
+- Minimum aggregate marks required: 60% for General category, 55% for SC/ST/OBC categories.
+- Valid scores in entrance exams such as JEE Main, TNEA rank, or state-level engineering entrance exams are accepted.
+- Direct admission is available for candidates with high board exam scores.
+
+Postgraduate Admission:
+- For M.E./M.Tech: Candidates must hold a B.E./B.Tech degree in the relevant discipline with minimum 55% aggregate.
+- Valid GATE score is preferred but not mandatory.
+- For MBA: Candidates must hold any bachelor's degree with minimum 50% marks. CAT/MAT/TANCET scores are accepted.
+- For MCA: Candidates must hold a BCA, B.Sc. (Computer Science/IT/Mathematics) degree with minimum 55% marks.
+
+=============================================================
+3. ACADEMIC CALENDAR
+=============================================================
+
+The academic year is divided into two semesters:
+
+Odd Semester (July - November):
+- Classes begin: First week of July
+- Internal Assessment 1: August (Week 6-7)
+- Internal Assessment 2: September (Week 12-13)
+- Model Examination: October (Week 16-17)
+- End Semester Examination: November
+
+Even Semester (January - May):
+- Classes begin: First week of January
+- Internal Assessment 1: February (Week 6-7)
+- Internal Assessment 2: March (Week 12-13)
+- Model Examination: April (Week 16-17)
+- End Semester Examination: May
+
+Semester holidays and festival leaves are announced separately by the administration.
+
+=============================================================
+4. EXAMINATION AND ASSESSMENT PATTERN
+=============================================================
+
+Internal Assessment (IA):
+- Two internal assessments are conducted per semester for each subject.
+- Each internal assessment carries 50 marks (written test: 40 marks + assignment/quiz: 10 marks).
+- The average of two internal assessments is calculated for the final IA marks.
+- IA contributes 20% to the final grade.
+
+End Semester Examination (ESE):
+- Duration: 3 hours per subject.
+- Maximum marks: 100.
+- ESE contributes 80% to the final grade.
+- Minimum passing marks: 50 out of 100 in ESE.
+- Students must score at least 50% aggregate (IA + ESE combined) to pass a subject.
+
+Practical Examinations:
+- Lab exams are conducted at the end of each semester.
+- Each practical exam carries 100 marks (Record: 20 + Viva: 20 + Experiment: 60).
+- Minimum passing marks in practicals: 50 out of 100.
+
+=============================================================
+5. GRADING SYSTEM
+=============================================================
+
+The college follows a 10-point CGPA grading system as per university norms:
+
+- O (Outstanding): 91-100 marks → 10 grade points
+- A+ (Excellent): 81-90 marks → 9 grade points
+- A (Very Good): 71-80 marks → 8 grade points
+- B+ (Good): 61-70 marks → 7 grade points
+- B (Above Average): 56-60 marks → 6 grade points
+- C (Average): 50-55 marks → 5 grade points
+- U (Fail): Below 50 marks → 0 grade points
+- SA (Shortage of Attendance): Detained due to low attendance → 0 grade points
+
+CGPA is calculated as the weighted average of all grade points earned across semesters.
+
+=============================================================
+6. ATTENDANCE POLICY
+=============================================================
+
+- Students must maintain a minimum of 75% attendance in each subject per semester.
+- Students with attendance between 65% and 74% may apply for attendance condonation with a valid medical certificate or approved leave letter.
+- Students below 65% attendance in any subject will be detained and will not be permitted to write the end semester examination for that subject.
+- Attendance is recorded for both theory and practical classes separately.
+- On-duty (OD) attendance is granted for students participating in inter-college events, seminars, workshops, and college-sponsored activities with prior approval.
+
+=============================================================
+7. COURSES AND CURRICULUM
+=============================================================
+
+The curriculum is designed as per the affiliated university guidelines and is updated every three years.
+
+First Year (Common to all branches):
+- Engineering Mathematics I and II
+- Engineering Physics
+- Engineering Chemistry
+- Engineering Graphics
+- Basic Civil and Mechanical Engineering
+- Basic Electrical and Electronics Engineering
+- Problem Solving and Python Programming
+- English for Communication
+- Environmental Science and Engineering
+
+Second Year onwards:
+- Core subjects specific to the branch
+- Elective subjects (students choose from a list of professional electives)
+- Open electives (students can choose from other departments)
+- Mini projects and seminar presentations
+
+Final Year:
+- Major project work (two semesters)
+- Industry internship (minimum 6 weeks)
+- Employability enhancement courses
+- Professional electives
+
+=============================================================
+8. PROJECT AND INTERNSHIP
+=============================================================
+
+Mini Project:
+- Conducted in the 5th or 6th semester.
+- Students work in groups of 2-4.
+- The project must solve a real-world problem related to the branch.
+- Evaluation: Internal review (50%) + Final viva (50%).
+
+Main Project:
+- Conducted across the 7th and 8th semesters.
+- Students can do the project in college or in an industry/research organization.
+- The project report must be submitted in the prescribed format.
+- Evaluation: Guide assessment + Internal committee review + Final viva with external examiner.
+
+Internship:
+- Minimum 6-week internship is mandatory for all UG students.
+- Internship can be done after 6th semester during the vacation period.
+- A completion certificate and internship report must be submitted to the department.
+- Credit is awarded based on the internship performance report.
+
+=============================================================
+9. SCHOLARSHIPS AND FINANCIAL AID
+=============================================================
+
+Government Scholarships:
+- Tamil Nadu Government scholarship for SC/ST students (full tuition fee waiver).
+- BC/MBC students are eligible for post-matric scholarship from the government.
+- First-generation graduate scholarship available for eligible students.
+
+Merit Scholarships:
+- Students securing top ranks in university examinations are eligible for college merit scholarships.
+- University rank holders (top 10 in the university) receive a cash award and certificate.
+
+Central Government Scholarships:
+- National Scholarship Portal (NSP) scholarships for minority communities.
+- Central Sector Scholarship for top 20 percentile in Class 12 board exams.
+
+Sports and Cultural Scholarships:
+- Students representing the state or national level in sports are eligible for fee concession.
+- Cultural achievers with state-level awards may apply for partial fee waiver.
+
+=============================================================
+10. LIBRARY AND LEARNING RESOURCES
+=============================================================
+
+The college library is open from 8:00 AM to 8:00 PM on working days and 9:00 AM to 5:00 PM on Saturdays.
+
+Resources available:
+- Over 50,000 books across all engineering and science disciplines.
+- Access to e-journals through NPTEL, IEEE Xplore, Springer, and Elsevier.
+- Digital library with 24/7 access to e-books and online resources.
+- Previous year question papers for all semesters and subjects.
+- Project report archives for reference.
+
+Book Borrowing Policy:
+- UG students can borrow up to 3 books at a time for 14 days.
+- PG students can borrow up to 5 books at a time for 21 days.
+- A fine of Rs. 2 per day per book is charged for late returns.
+- Reference books and journals cannot be borrowed but can be used inside the library.
+
+=============================================================
+11. LABORATORIES AND FACILITIES
+=============================================================
+
+Each department is equipped with well-furnished laboratories:
+
+CSE/IT/AIDS Department:
+- Programming Lab (Python, Java, C/C++)
+- Data Structures and Algorithms Lab
+- Database Management Systems Lab
+- Networks and Cyber Security Lab
+- Artificial Intelligence and Machine Learning Lab
+- Cloud Computing Lab
+
+ECE Department:
+- Basic Electronics Lab
+- Digital Electronics Lab
+- Analog and Digital Communication Lab
+- VLSI Design Lab
+- Embedded Systems and IoT Lab
+
+Mechanical Department:
+- Manufacturing Technology Lab
+- Fluid Mechanics and Machinery Lab
+- Thermal Engineering Lab
+- CAD/CAM Lab
+- Metrology and Measurements Lab
+
+All labs are equipped with licensed software and modern equipment.
+
+=============================================================
+12. FACULTY AND ACADEMIC SUPPORT
+=============================================================
+
+- Each student is assigned a faculty mentor/advisor for academic and personal guidance.
+- Faculty consultation hours are available every day from 1:00 PM to 2:00 PM.
+- Slow learners are identified after Internal Assessment 1 and given additional coaching.
+- Advanced learners are guided for competitive exams like GATE, GRE, and UPSC.
+- Peer tutoring programs are available for students who need help in specific subjects.
+
+Faculty Qualifications:
+- All professors hold a minimum of M.E./M.Tech degree.
+- Over 60% of faculty members hold PhD degrees.
+- Faculty regularly attend seminars, workshops, and Faculty Development Programs (FDPs).
+
+=============================================================
+13. RULES AND REGULATIONS
+=============================================================
+
+Academic Integrity:
+- Plagiarism in assignments, projects, and reports is strictly prohibited.
+- Malpractice in examinations will lead to cancellation of the exam and disciplinary action.
+- Students must submit original work for all internal assessments.
+
+Classroom Conduct:
+- Students must be present in class before the faculty enters.
+- Mobile phones must be switched off or kept on silent mode inside classrooms and labs.
+- Students must wear the college ID card at all times within the campus.
+- Dress code: College uniform is mandatory on all working days.
+
+Late Entry:
+- Students arriving late by more than 5 minutes will be marked absent for that period.
+- Habitual late-comers will be reported to the department head and parents will be informed.
+
+=============================================================
+14. STUDENT SUPPORT SERVICES
+=============================================================
+
+Placement Cell:
+- The Training and Placement cell helps students get internships and job offers.
+- Regular training sessions on aptitude, communication, and coding are conducted.
+- On-campus recruitment drives are held from the 7th semester onwards.
+- Top companies visiting campus include TCS, Infosys, Wipro, HCL, Cognizant, and Accenture.
+
+Counseling Cell:
+- A professional counselor is available on campus Monday to Friday.
+- Students facing academic stress, personal issues, or mental health concerns can seek help confidentially.
+- Group counseling sessions are held at the beginning of each semester.
+
+Anti-Ragging Cell:
+- Ragging in any form is strictly prohibited as per UGC regulations.
+- Students can report ragging incidents to the anti-ragging committee or helpline.
+- Severe action including expulsion will be taken against those involved in ragging.
+
+Grievance Redressal:
+- Students can submit academic or administrative grievances through the college portal or in writing to the HOD.
+- Grievances are addressed within 7 working days.
+
+=============================================================
+15. HOSTEL AND ACCOMMODATION
+=============================================================
+
+- Separate hostel facilities are available for boys and girls.
+- Hostel fee includes accommodation, meals (breakfast, lunch, and dinner), and Wi-Fi.
+- Hostel warden is available 24/7 for emergencies.
+- Curfew time for students: 9:00 PM on weekdays, 10:00 PM on weekends.
+- Parents must submit written permission for students to go home during weekends.
+- Hostel rooms are allotted on a first-come, first-served basis during admission.
+
+=============================================================
+16. EXTRACURRICULAR ACTIVITIES
+=============================================================
+
+Technical Clubs:
+- Coding Club, Robotics Club, AI/ML Club, IoT Club, Cybersecurity Club.
+- Clubs organize hackathons, workshops, and guest lectures throughout the year.
+
+Cultural Activities:
+- Annual college fest (usually held in February/March) includes cultural competitions, technical events, and sports.
+- Students can participate in inter-college cultural and technical fests with prior permission.
+
+Sports:
+- College has facilities for cricket, football, volleyball, basketball, badminton, and athletics.
+- Inter-departmental sports events are conducted every year.
+- State and national level sports achievers are given special recognition.
+
+NSS and NCC:
+- National Service Scheme (NSS) conducts community service and awareness programs.
+- National Cadet Corps (NCC) is available for students interested in military training.
+- Participation in NSS/NCC camps and activities earns additional credits.
+
+=============================================================
+END OF ACADEMICS INFORMATION
+=============================================================
