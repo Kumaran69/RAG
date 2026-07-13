@@ -1,0 +1,17 @@
+# Never bake secrets into the image
+.streamlit/secrets.toml
+.env
+
+# Local dev / vector db artifacts — regenerated at runtime
+chroma_pdf_db/
+__pycache__/
+*.pyc
+
+# Git and editor cruft
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Docs not needed inside the container
+README.md
