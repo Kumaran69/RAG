@@ -8,3 +8,4 @@ langchain-text-splitters==0.3.8
 chromadb==0.5.23
 pypdf
 huggingface_hub
+sentence-transformers

@@ -40,7 +40,7 @@
 import streamlit as st
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_community.embeddings import HuggingFaceInferenceAPIEmbeddings
+from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
 from langchain_groq import ChatGroq
 from langchain.chains import RetrievalQA
@@ -150,10 +150,9 @@ if uploaded_file and st.session_state.qa_chain is None:
 
         # EMBED: Convert each chunk into a vector using Hugging Face's
         # hosted Inference API — no local model loaded, minimal memory use
-        embeddings = HuggingFaceInferenceAPIEmbeddings(
-            api_key=hf_token,
+        embeddings = HuggingFaceEmbeddings(
             model_name="sentence-transformers/all-MiniLM-L6-v2"
-        )
+)
 
         # STORE: Save vectors in ChromaDB (local vector database)
         vectordb = Chroma.from_documents(
