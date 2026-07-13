@@ -1,6 +1,5 @@
 streamlit
 langchain==0.3.25
-langchain-classic==0.3.25
 langchain-community==0.3.24
 langchain-core>=0.3.60,<1.0.0
 langchain-groq==0.2.5
