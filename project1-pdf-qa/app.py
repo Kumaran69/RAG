@@ -5,36 +5,42 @@
 #  HOW IT WORKS:
 #  1. User uploads a PDF
 #  2. PDF is split into small chunks (500 chars each)
-#  3. Each chunk is converted to a vector (embedding) — runs locally, free
+#  3. Each chunk is converted to a vector (embedding) via Hugging Face's
+#     hosted Inference API — no local model loaded, low memory footprint
 #  4. Vectors are stored in ChromaDB (local vector database)
 #  5. User asks a question
 #  6. Question is converted to vector → find similar chunks
 #  7. Similar chunks + question are sent to Groq's hosted LLM (free API)
 #  8. LLM generates answer based on the PDF content
 #
-#  WHY GROQ INSTEAD OF OLLAMA:
-#  Ollama needs a local server running (localhost:11434), which does NOT
-#  exist on Streamlit Community Cloud. Groq is a hosted API with a free
-#  tier — no local server needed, works from any deployed environment.
+#  WHY HOSTED APIS (GROQ + HF) INSTEAD OF LOCAL MODELS:
+#  Running an LLM (Ollama) or an embedding model (sentence-transformers/
+#  torch) locally needs either a running server or 300MB+ of RAM loaded
+#  into the container. Free-tier containers (Render, HF Spaces free CPU,
+#  etc.) are memory-constrained, so hosted APIs keep the image small and
+#  avoid out-of-memory crashes — a good fit for a lightweight Docker image.
 #
-#  GET A FREE GROQ API KEY:
-#  1. Go to https://console.groq.com
-#  2. Sign up (no credit card required)
-#  3. Create an API key
-#  4. Add it as a Streamlit secret (see notes at bottom of file)
+#  GET FREE API KEYS:
+#  1. Groq:          https://console.groq.com          → API Keys
+#  2. Hugging Face:  https://huggingface.co/settings/tokens  → Read token
 #
-#  INSTALL:
-#  pip install streamlit langchain langchain-community langchain-groq
-#          langchain-chroma chromadb pypdf sentence-transformers
+#  DOCKER — BUILD & RUN LOCALLY:
+#  docker build -t pdf-qa-bot .
+#  docker run -p 8501:8501 \
+#      -e GROQ_API_KEY="gsk_your_key" \
+#      -e HF_TOKEN="hf_your_token" \
+#      pdf-qa-bot
+#  Then open http://localhost:8501
 #
-#  RUN LOCALLY:
+#  RUN WITHOUT DOCKER (plain local dev):
+#  pip install -r requirements.txt
 #  streamlit run app.py
 # ============================================================
 
 import streamlit as st
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_community.embeddings import SentenceTransformerEmbeddings
+from langchain_community.embeddings import HuggingFaceInferenceAPIEmbeddings
 from langchain_chroma import Chroma
 from langchain_groq import ChatGroq
 from langchain.chains import RetrievalQA
@@ -76,6 +82,33 @@ if not groq_api_key:
     st.warning("👈 Please enter your Groq API key in the sidebar to continue.")
     st.stop()
 
+# ── Get Hugging Face token (for hosted embeddings API) ────────
+# We use HF's hosted Inference API for embeddings instead of loading a
+# model locally with sentence-transformers/torch. This is a deliberate
+# choice: local embedding models can need 300-400MB+ of RAM, which
+# exceeds free-tier limits on platforms like Render (512MB) and causes
+# out-of-memory crashes. A hosted API call has almost no memory cost.
+try:
+    hf_token = st.secrets.get("HF_TOKEN", None)
+except Exception:
+    hf_token = None
+
+if not hf_token:
+    hf_token = os.environ.get("HF_TOKEN", None)
+
+if not hf_token:
+    with st.sidebar:
+        st.markdown("### 🔑 Hugging Face Token")
+        st.markdown(
+            "Get a free token at [huggingface.co/settings/tokens]"
+            "(https://huggingface.co/settings/tokens) — 'Read' access is enough."
+        )
+        hf_token = st.text_input("Enter your Hugging Face token", type="password")
+
+if not hf_token:
+    st.warning("👈 Please enter your Hugging Face token in the sidebar to continue.")
+    st.stop()
+
 # ── Session state ─────────────────────────────────────────────
 # Keeps the QA chain alive between reruns
 if "qa_chain" not in st.session_state:
@@ -115,9 +148,12 @@ if uploaded_file and st.session_state.qa_chain is None:
         chunks = splitter.split_documents(pages)
         st.info(f"✅ Split into {len(chunks)} searchable chunks")
 
-        # EMBED: Convert each chunk into a vector using sentence-transformers
-        # This runs locally, in-process — no API key or server needed for this part
-        embeddings = SentenceTransformerEmbeddings(model_name="all-MiniLM-L6-v2")
+        # EMBED: Convert each chunk into a vector using Hugging Face's
+        # hosted Inference API — no local model loaded, minimal memory use
+        embeddings = HuggingFaceInferenceAPIEmbeddings(
+            api_key=hf_token,
+            model_name="sentence-transformers/all-MiniLM-L6-v2"
+        )
 
         # STORE: Save vectors in ChromaDB (local vector database)
         vectordb = Chroma.from_documents(
@@ -222,13 +258,35 @@ elif not uploaded_file:
     """)
 
 # ============================================================
-#  DEPLOYMENT NOTES (Streamlit Community Cloud)
+#  DEPLOYMENT NOTES (Docker)
 # ============================================================
-#  1. Push this file + requirements.txt to your GitHub repo.
-#  2. On https://share.streamlit.io, create a new app from that repo.
-#  3. In the app's settings → "Secrets", add:
-#         GROQ_API_KEY = "your-groq-key-here"
-#     This avoids putting your key in code or typing it every visit.
-#  4. Deploy. The sidebar text input is a fallback for anyone running
-#     the app without secrets configured (e.g. local testing).
+#  1. Files needed alongside this one: requirements.txt, Dockerfile,
+#     .dockerignore
+#
+#  2. Build the image:
+#         docker build -t pdf-qa-bot .
+#
+#  3. Run it locally to test, passing keys as env vars (never bake keys
+#     into the image itself):
+#         docker run -p 8501:8501 ^
+#             -e GROQ_API_KEY="gsk_your_key" ^
+#             -e HF_TOKEN="hf_your_token" ^
+#             pdf-qa-bot
+#     (use \ instead of ^ for line continuation on Mac/Linux)
+#
+#  4. Deploying the image to a live server — pick one:
+#     - Render: create a Web Service, choose "Docker" as the runtime
+#       (instead of Python auto-detect), point it at this repo. Add
+#       GROQ_API_KEY and HF_TOKEN under the service's Environment tab.
+#     - Hugging Face Spaces: create a Space with SDK "Docker" (not
+#       Streamlit this time), push these files to the Space repo, add
+#       secrets under Settings → Repository secrets.
+#     - Fly.io / Railway: both support deploying a Dockerfile-based
+#       app directly via their CLI or GitHub integration.
+#
+#  5. This app reads GROQ_API_KEY and HF_TOKEN from (in priority order):
+#     Streamlit secrets → environment variables → sidebar text input.
+#     Docker deployments should use environment variables (-e flags or
+#     the platform's secrets/env settings) — the sidebar input is just
+#     a fallback for quick local testing without any of the above set.
 # ============================================================
